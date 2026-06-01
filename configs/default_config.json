@@ -1,0 +1,11 @@
+{
+  "width": 20,
+  "height": 12,
+  "ants": 3,
+  "steps": 30,
+  "corrupt_every": 5,
+  "injection_mode": "ant",
+  "render_every": 5,
+  "max_anomaly_log": 200,
+  "seed": 42
+}

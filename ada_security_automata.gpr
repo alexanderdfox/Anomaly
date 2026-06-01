@@ -1,0 +1,8 @@
+project Ada_Security_Automata is
+   for Main use ("main.adb", "harddrive_integrity_main.adb");
+   for Source_Dirs use (".");
+
+   package Compiler is
+      for Default_Switches ("Ada") use ("-gnat2022", "-O0", "-g");
+   end Compiler;
+end Ada_Security_Automata;
